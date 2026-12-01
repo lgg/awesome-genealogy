@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Awesome Genealogy">
+  <rect x="10" y="10" width="180" height="180" rx="42" fill="#41301E"/>
+  <rect x="11" y="11" width="178" height="178" rx="41" fill="none" stroke="#F3C684" stroke-opacity=".22" stroke-width="2"/>
+  <g fill="none" stroke="#F3C684" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="52" r="15"/><circle cx="55" cy="112" r="15"/><circle cx="145" cy="112" r="15"/><path d="M100 67v19M55 97V86h90v11M55 127v16m90-16v16"/><circle cx="55" cy="155" r="10"/><circle cx="145" cy="155" r="10"/></g>
+</svg>

@@ -1,5 +1,21 @@
 # Awesome Genealogy [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<p align="center">
+  <img src="docs/assets/logo.svg" alt="Awesome Genealogy logo" width="200"/>
+</p>
+
+<p align="center">
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-CC0%201.0-lightgrey" alt="License: CC0 1.0"/>
+  </a>
+  <a href="https://github.com/lgg/awesome-genealogy/commits/master">
+    <img src="https://img.shields.io/github/last-commit/lgg/awesome-genealogy" alt="Last Commit"/>
+  </a>
+  <a href="CONTRIBUTING.md">
+    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"/>
+  </a>
+</p>
+
 > A curated list of genealogy applications, collaborative family trees, archives, transcription tools, visualization tools, data standards, developer resources, and genetic genealogy services.
 
 Genealogy combines historical research, source evaluation, personal data, and long-term preservation. This list focuses on practical tools for building and sharing family trees, working with GEDCOM data, finding and transcribing records, organizing archival research, and developing genealogy software. Treat information about living people and genetic data with particular care, consent, and respect for local law.
