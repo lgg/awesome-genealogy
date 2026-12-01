@@ -20,6 +20,12 @@ jobs:
           cp README.md /tmp/README.md
           trap 'cp /tmp/README.md README.md' EXIT
 
+          # Present the centered HTML title as Markdown to awesome-lint only.
+          grep -Fx '<h1 align="center">Awesome Genealogy</h1>' README.md
+          grep -F 'src="https://awesome.re/badge.svg"' README.md
+          sed -i '/^<h1 align="center">/d; /<a href="https:\/\/awesome.re"><img src="https:\/\/awesome.re\/badge.svg"/d' README.md
+          sed -i '1i# Awesome Genealogy [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)\n' README.md
+
           # Repository metadata is managed separately. In particular, a new
           # LICENSE file is not visible through GitHub's repository API until
           # the pull request containing it has been merged.
