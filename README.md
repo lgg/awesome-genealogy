@@ -133,6 +133,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [FHISO](https://fhiso.org/) - `Free` — Community organization developing open interoperability standards for family-history information.
 - [GEDCOM X](https://github.com/FamilySearch/gedcomx) - `Open Source` `Free` — Extensible data model and serialization formats for exchanging genealogical conclusions, evidence, sources, and records.
 - [GEDZIP](https://gedcom.io/specifications/FamilySearchGEDCOMv7.html#the-gedzip-file-format) - `Free` — GEDCOM 7 container format for packaging a tree together with referenced media files.
+- [Open Genogram Notation](https://genogramai.com/notation) - `Open Source` `Free` — Versioned standard for genogram symbols (family relationship diagrams with partnerships, emotional ties and health history), with a Genogram JSON interchange format and JSON Schema, one SVG per symbol, and an MIT-licensed validator and renderer; spec and data are CC BY 4.0.
 
 ## APIs and Open Data
 
