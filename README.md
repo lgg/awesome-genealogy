@@ -114,7 +114,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 ## Geographic and Reference Resources
 
 - [DialWick](https://dialwick.com/) - `Free` — US area-code and ZIP-code reference for identifying modern geographic locations mentioned in family-history records.
-- [Historic Aerial View](https://historicaerialview.com/) - `Freemium` — Viewer for historic aerial photos and old satellite imagery (1924–2026) to see how an ancestor's home, street or farm looked in a given year; free to explore, paid exports.
+- [Historic Aerial View](https://historicaerialview.com/) - `Freemium` — Historic aerial and satellite imagery for researching ancestral homes, streets, and farms; free viewing is limited to watermarked previews of three recent imagery layers per location, with full historical access and exports requiring a paid plan.
 
 ## Libraries and Developer Tools
 
