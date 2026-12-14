@@ -110,6 +110,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [Transkribus](https://www.transkribus.org/) - `Freemium` — Platform for handwriting recognition, OCR, layout analysis, transcription, and searching of historical documents.
 - [Tropy](https://github.com/tropy/tropy) - `Open Source` `Free` — Desktop research tool for organizing, describing, annotating, and citing photographs of archival materials.
 - [Zotero](https://www.zotero.org/) - `Open Source` `Freemium` — Open-source reference manager for collecting, organizing, annotating, citing, and sharing genealogical sources and research notes.
+- [Cotton for Family Historians](https://www.heycotton.app/for/genealogy) - `Freemium` — Chrome extension that turns record search results into lists, keeps each record with where it was found, and lays the family out on a board and a map.
 
 ## Geographic and Reference Resources
 
