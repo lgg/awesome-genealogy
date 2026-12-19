@@ -106,6 +106,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 
 - [eScriptorium](https://gitlab.com/scripta/escriptorium) - `Open Source` `Free` — Open-source platform for segmenting, transcribing, and training handwriting-recognition models on historical documents.
 - [FromThePage](https://github.com/benwbrum/fromthepage) - `Open Source` `Freemium` — Open-source collaborative platform for transcribing handwritten documents with version history, subject indexing, and Internet Archive integration.
+- [HandwritingToText](https://handwritingtotext.io/transcribe-old-handwriting/) - `Free` — Transcribes scanned family letters and diaries into editable text or searchable PDFs, up to 10 pages a day.
 - [OCR4all](https://www.ocr4all.org/) - `Open Source` `Free` — Open-source OCR workflow designed for historical printed documents, including layout analysis, model training, recognition, and correction.
 - [Transkribus](https://www.transkribus.org/) - `Freemium` — Platform for handwriting recognition, OCR, layout analysis, transcription, and searching of historical documents.
 - [Tropy](https://github.com/tropy/tropy) - `Open Source` `Free` — Desktop research tool for organizing, describing, annotating, and citing photographs of archival materials.
