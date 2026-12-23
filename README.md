@@ -94,6 +94,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 
 - [Betty](https://github.com/bartfeenstra/betty) - `Open Source` `Free` — Static-site generator that turns Gramps and GEDCOM family trees into interactive, encyclopedia-style genealogy websites.
 - [Diagram Smith Family Tree Maker](https://diagramsmith.com/family-tree-maker/) - `Free` — Browser tool that lays out partners, children and parents as you add them, imports and exports GEDCOM (names, dates, couples and children; no photos, places or sources), and downloads the tree as PNG, SVG, or PDF.
+- [Family Tree Generator](https://familytreegenerator.org/) - `Free` — Browser tool that builds a tree as you add parents, partners, children and siblings, imports and exports GEDCOM (names, sex, dates and family links; no places, notes or photos), draws descendant or ancestor charts, and downloads a print-size poster as vector PDF or SVG, or as PNG, on paper from Letter and A4 up to A0.
 - [ged2dot](https://github.com/vmiklos/ged2dot) - `Open Source` `Free` — Command-line converter that turns GEDCOM data into Graphviz graphs for custom family-tree rendering.
 - [GEDCOM to Visual Map](https://github.com/D-Jeffrey/gedcom-to-visualmap) - `Open Source` `Free` — Converts GEDCOM place and event data into an interactive geographic visualization.
 - [GenogramMap](https://genogrammap.com/) - `Free` — Draw multigenerational genograms with partnerships, parent–child links, and birth and death years, and export the diagrams as PNG or SVG.
