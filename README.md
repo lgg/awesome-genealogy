@@ -107,7 +107,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [eScriptorium](https://gitlab.com/scripta/escriptorium) - `Open Source` `Free` — Open-source platform for segmenting, transcribing, and training handwriting-recognition models on historical documents.
 - [FromThePage](https://github.com/benwbrum/fromthepage) - `Open Source` `Freemium` — Open-source collaborative platform for transcribing handwritten documents with version history, subject indexing, and Internet Archive integration.
 - [OCR4all](https://www.ocr4all.org/) - `Open Source` `Free` — Open-source OCR workflow designed for historical printed documents, including layout analysis, model training, recognition, and correction.
-- [Old Record Reader](https://geoteamjulius.github.io/old-record-reader/) - `Paid` — AI transcription and English translation of handwritten German letters and pre-1918 Russian-language vital records, with uncertain names marked; first page free.
+- [Old Record Reader](https://geoteam.app/old-record-reader/) - `Paid` — AI transcription and English translation of handwritten German letters and pre-1918 Russian-language vital records, with uncertain names marked; first page free.
 - [Transkribus](https://www.transkribus.org/) - `Freemium` — Platform for handwriting recognition, OCR, layout analysis, transcription, and searching of historical documents.
 - [Tropy](https://github.com/tropy/tropy) - `Open Source` `Free` — Desktop research tool for organizing, describing, annotating, and citing photographs of archival materials.
 - [Zotero](https://www.zotero.org/) - `Open Source` `Freemium` — Open-source reference manager for collecting, organizing, annotating, citing, and sharing genealogical sources and research notes.
