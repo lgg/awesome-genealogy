@@ -81,6 +81,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [Ancestral Fire](https://ancestral-fire.com/) - `Freemium` — Family history app that brings in a family from FamilySearch or a GEDCOM file and tells you who they were, with the source behind each fact; also works inside Claude and ChatGPT. Sign-up is currently unavailable in the European Union, Iceland, Liechtenstein, and Norway.
 - [Ancestry](https://www.ancestry.com/) - `Freemium` — Commercial family-tree platform with a large collection of historical records, user trees, hints, and DNA matching.
 - [BillionGraves](https://billiongraves.com/) - `Freemium` — Cemetery database built from GPS-tagged headstone photographs and volunteer transcriptions.
+- [FamAtlas](https://famatlas.com/) - `Freemium` — Norwegian-language private family tree with GEDCOM import and export, pre-filled searches at Digitalarkivet and the National Library of Norway, maps, fan chart, timeline, and audio recordings on person cards.
 - [FamilySearch](https://www.familysearch.org/) - `Free` — Free collaborative family tree, digitized record collection, catalog, research wiki, and genealogy learning platform.
 - [Find a Grave](https://www.findagrave.com/) - `Free` — Community-maintained cemetery memorial database with photographs, biographies, and family links.
 - [Findmypast](https://www.findmypast.com/) - `Freemium` — Commercial research service specializing in British and Irish records, historical newspapers, family trees, and record hints.
