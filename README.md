@@ -40,15 +40,13 @@ Genealogy combines historical research, source evaluation, personal data, and lo
 
 ## Resource Labels
 
-These labels describe the resources listed below (reviewed October 2026):
+Only free resources or freemium resources with meaningful, ongoing free genealogical functionality are eligible for inclusion. These labels describe the resources listed below:
 
 `Open Source`: Software released under an open-source license; source availability is separate from pricing.
 
 `Free`: Core listed functionality or access is available without payment.
 
-`Freemium`: A useful free tier or workflow exists, with paid enhancements, extra usage, exports, or services.
-
-`Paid`: Meaningful use generally requires payment, though trials or previews may exist.
+`Freemium`: A useful, ongoing free tier or workflow exists, with optional paid enhancements, extra usage, exports, or services. A time-limited trial, one-time introductory allowance, single sample page, or preview-only access does not qualify as a meaningful free tier.
 
 Prices, offerings, and availability can change. Self-hosting can incur infrastructure costs, and some archives link to records provided under separate access terms. Absence of an `Open Source` label does **not** prove a resource is closed-source: archives, standards, services, and APIs may not publish software source code. Labels are not attached to the Related Awesome Lists, which index other collections.
 
@@ -59,8 +57,6 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [Family Gem](https://github.com/michelesalvador/FamilyGem) - `Open Source` `Freemium` — Android family-tree editor with GEDCOM import and export, sources, media, collaboration, and chart export.
 - [GEDKeeper](https://github.com/Serg-Norseman/GEDKeeper) - `Open Source` `Free` — Cross-platform personal genealogy database with GEDCOM support, charts, maps, plugins, command-line tools, and an MCP server.
 - [Gramps](https://github.com/gramps-project/gramps) - `Open Source` `Free` — Feature-complete desktop genealogy application with source management, reports, maps, media, relationship analysis, and an extension ecosystem.
-- [MacFamilyTree](https://www.syniumsoftware.com/macfamilytree) - `Paid` — Genealogy application for macOS, iPhone, and iPad with GEDCOM, FamilySearch integration, CloudTree collaboration, maps, and interactive charts.
-- [Reunion](https://www.leisterpro.com/doc/version14/reunion/welcome.php) - `Paid` — Genealogy application for macOS with source documentation, multimedia, reports, charts, web publishing, and companion mobile apps.
 - [RootsMagic](https://www.rootsmagic.com/) - `Freemium` — Windows and macOS genealogy application with offline family-tree management, record hints, source tools, reports, charts, books, and web publishing.
 
 ## Web and Self-Hosted Applications
@@ -73,7 +69,6 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [Liberu Genealogy](https://github.com/liberu-genealogy/genealogy-laravel) - `Open Source` `Free` — Laravel-based genealogy platform for managing people, families, events, sources, places, and GEDCOM data.
 - [Silsilah](https://github.com/nafiesl/silsilah) - `Open Source` `Free` — Laravel family-tree application designed for recording and sharing extended family relationships.
 - [stammgit](https://github.com/kstucki/stammgit) - `Open Source` `Free` — Git-native family tree application storing data as plain YAML in a Git repository, with local-first browser editing, GEDCOM import and export, and source document management.
-- [The Next Generation of Genealogy Sitebuilding](https://www.tngsitebuilding.com/) - `Paid` — Commercial self-hosted PHP and MySQL genealogy platform for publishing trees, media, sources, reports, maps, and DNA test information.
 - [webtrees](https://github.com/fisharebest/webtrees) - `Open Source` `Free` — Mature online collaborative genealogy application with full editing, privacy controls, media management, modules, and GEDCOM support.
 
 ## Hosted Trees and Research Services
@@ -98,7 +93,6 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [ged2dot](https://github.com/vmiklos/ged2dot) - `Open Source` `Free` — Command-line converter that turns GEDCOM data into Graphviz graphs for custom family-tree rendering.
 - [GEDCOM to Visual Map](https://github.com/D-Jeffrey/gedcom-to-visualmap) - `Open Source` `Free` — Converts GEDCOM place and event data into an interactive geographic visualization.
 - [GenogramMap](https://genogrammap.com/) - `Free` — Draw multigenerational genograms with partnerships, parent–child links, and birth and death years, and export the diagrams as PNG or SVG.
-- [HexMobius Family Charts](https://familyatlas.hexmobius.com/) - `Paid` — Browser tool that converts GEDCOM files into printable ancestor charts, A3/A2 poster PDFs, or overlapping A4 print sheets.
 - [KinGraph](https://github.com/rstacruz/kingraph) - `Open Source` `Free` — Small command-line tool that converts a concise YAML family description into SVG, PNG, or Graphviz output.
 - [Topola Genealogy Viewer](https://github.com/PeWu/topola-viewer) - `Open Source` `Free` — Privacy-friendly interactive GEDCOM and GEDZIP viewer with multiple chart modes and PDF, PNG, and SVG export.
 - [WebTreePrint](https://webtreeprint.com/) - `Freemium` — Browser service for generating large printable family-tree charts from GEDCOM files.
@@ -116,7 +110,6 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 ## Geographic and Reference Resources
 
 - [DialWick](https://dialwick.com/) - `Free` — US area-code and ZIP-code reference for identifying modern geographic locations mentioned in family-history records.
-- [Historic Aerial View](https://historicaerialview.com/) - `Freemium` — Historic aerial and satellite imagery for researching ancestral homes, streets, and farms; free viewing is limited to watermarked previews of three recent imagery layers per location, with full historical access and exports requiring a paid plan.
 
 ## Libraries and Developer Tools
 
@@ -174,13 +167,9 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 ## Genetic Genealogy
 
 - [DNA Painter](https://dnapainter.com/) - `Freemium` — Chromosome mapping, relationship probability, shared-centimorgan, and hypothesis tools for genetic genealogy.
-- [DNAGedcom](https://www.dnagedcom.com/) - `Paid` — Utilities for downloading, combining, and analyzing DNA match data from supported testing services.
-- [FamilyTreeDNA](https://www.familytreedna.com/) - `Paid` — Commercial genetic-genealogy service offering autosomal, Y-DNA, and mitochondrial DNA tests with matching and project tools.
 - [GEDmatch](https://www.gedmatch.com/) - `Freemium` — Third-party autosomal DNA comparison and analysis service for uploaded test data.
-- [Genetic Affairs](https://www.geneticaffairs.com/) - `Freemium` — DNA match clustering, tree-building, and research automation tools across supported testing platforms.
 - [ISOGG Wiki](https://isogg.org/wiki/) - `Free` — Community reference for genetic genealogy concepts, testing, haplogroups, tools, and ethical considerations.
 - [mitoYDNA](https://www.mitoydna.org/) - `Free` — Volunteer-run open database for mitochondrial and Y-DNA sequences, haplogroups, matching, and collaborative research.
-- [YFull](https://www.yfull.com/) - `Paid` — Independent Y-DNA and mitochondrial DNA analysis service providing phylogenetic trees, age estimates, matches, and variant interpretation.
 
 ## Historical Projects
 
