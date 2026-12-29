@@ -103,6 +103,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [FromThePage](https://github.com/benwbrum/fromthepage) - `Open Source` `Freemium` — Open-source collaborative platform for transcribing handwritten documents with version history, subject indexing, and Internet Archive integration.
 - [Genealogy Research](https://github.com/wiltodelta/genealogy-research-skill) - `Open Source` `Free` — AI agent skill and Python tools for finding archival records in the former Russian Empire and Soviet Union and checking GEDCOM 5.5.1 files for broken links and conflicting dates.
 - [OCR4all](https://www.ocr4all.org/) - `Open Source` `Free` — Open-source OCR workflow designed for historical printed documents, including layout analysis, model training, recognition, and correction.
+- [Old Ink Guides](https://oldink.app/guides) - `Free` — Guides to the wording of family records in eleven languages, with browser tools that show a name in Kurrent and Sütterlin and convert French Republican dates.
 - [Transkribus](https://www.transkribus.org/) - `Freemium` — Platform for handwriting recognition, OCR, layout analysis, transcription, and searching of historical documents.
 - [Tropy](https://github.com/tropy/tropy) - `Open Source` `Free` — Desktop research tool for organizing, describing, annotating, and citing photographs of archival materials.
 - [Zotero](https://www.zotero.org/) - `Open Source` `Freemium` — Open-source reference manager for collecting, organizing, annotating, citing, and sharing genealogical sources and research notes.
