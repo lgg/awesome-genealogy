@@ -170,6 +170,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [GEDmatch](https://www.gedmatch.com/) - `Freemium` — Third-party autosomal DNA comparison and analysis service for uploaded test data.
 - [ISOGG Wiki](https://isogg.org/wiki/) - `Free` — Community reference for genetic genealogy concepts, testing, haplogroups, tools, and ethical considerations.
 - [mitoYDNA](https://www.mitoydna.org/) - `Free` — Volunteer-run open database for mitochondrial and Y-DNA sequences, haplogroups, matching, and collaborative research.
+- [Raw DNA analysis services compared](https://indaga.ai/learn/raw-dna-analysis-services-compared) - `Free` — Dated comparison of third-party services for raw DNA files, including relative-matching services, covering accepted formats, results, and file retention; published by one of the compared services.
 
 ## Historical Projects
 
