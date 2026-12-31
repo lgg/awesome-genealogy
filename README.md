@@ -92,6 +92,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [Family Tree Generator](https://familytreegenerator.org/) - `Free` — Browser-based family tree editor and printable ancestor or descendant chart generator with limited GEDCOM import/export and PDF, SVG, and PNG export on paper from Letter and A4 up to A0.
 - [ged2dot](https://github.com/vmiklos/ged2dot) - `Open Source` `Free` — Command-line converter that turns GEDCOM data into Graphviz graphs for custom family-tree rendering.
 - [GEDCOM to Visual Map](https://github.com/D-Jeffrey/gedcom-to-visualmap) - `Open Source` `Free` — Converts GEDCOM place and event data into an interactive geographic visualization.
+- [Genealogy Atlas](https://github.com/oviron/genealogy-atlas) - `Open Source` `Free` — Browser-based genealogy viewer for GEDCOM and Genealogy Agent Kit workspaces, with interactive family trees, migration maps, lifespan timelines, and archival source inspection.
 - [GenogramMap](https://genogrammap.com/) - `Free` — Draw multigenerational genograms with partnerships, parent–child links, and birth and death years, and export the diagrams as PNG or SVG.
 - [KinGraph](https://github.com/rstacruz/kingraph) - `Open Source` `Free` — Small command-line tool that converts a concise YAML family description into SVG, PNG, or Graphviz output.
 - [Topola Genealogy Viewer](https://github.com/PeWu/topola-viewer) - `Open Source` `Free` — Privacy-friendly interactive GEDCOM and GEDZIP viewer with multiple chart modes and PDF, PNG, and SVG export.
@@ -101,6 +102,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 
 - [eScriptorium](https://gitlab.com/scripta/escriptorium) - `Open Source` `Free` — Open-source platform for segmenting, transcribing, and training handwriting-recognition models on historical documents.
 - [FromThePage](https://github.com/benwbrum/fromthepage) - `Open Source` `Freemium` — Open-source collaborative platform for transcribing handwritten documents with version history, subject indexing, and Internet Archive integration.
+- [Genealogy Agent Kit](https://github.com/oviron/genealogy-agent-kit) - `Open Source` `Free` — Model-agnostic AI agent skills and Python CLI for archival research, source discovery, evidence verification, research planning, and GEDCOM 5.5.1 export.
 - [Genealogy Research](https://github.com/wiltodelta/genealogy-research-skill) - `Open Source` `Free` — AI agent skill and Python tools for finding archival records in the former Russian Empire and Soviet Union and checking GEDCOM 5.5.1 files for broken links and conflicting dates.
 - [OCR4all](https://www.ocr4all.org/) - `Open Source` `Free` — Open-source OCR workflow designed for historical printed documents, including layout analysis, model training, recognition, and correction.
 - [Transkribus](https://www.transkribus.org/) - `Freemium` — Platform for handwriting recognition, OCR, layout analysis, transcription, and searching of historical documents.
