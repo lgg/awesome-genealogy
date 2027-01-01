@@ -34,6 +34,10 @@ jobs:
         run: python3 scripts/validate_catalog.py
       - name: Test catalog validator
         run: python3 -m unittest discover -s tests -p 'test_*.py' -v
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: '24'
       - name: Run awesome-list content lint
         shell: bash
         run: |
