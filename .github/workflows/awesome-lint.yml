@@ -3,17 +3,37 @@ name: Awesome Lint
 on:
   pull_request:
   push:
-    branches:
-      - master
+    branches: [master]
+  workflow_dispatch:
+  schedule:
+    - cron: '37 5 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: awesome-lint-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
 
 jobs:
   awesome-lint:
+    if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
-
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Validate Markdown links and anchors
+        uses: Aws-Abdulsattar/Linkguard@186aacc69d4b56a110a4d4bb262f95f561b9e559 # v0.6.0
+        with:
+          internal-only: 'true'
+          fail-on-empty: 'true'
+      - name: Validate genealogy catalog
+        run: python3 scripts/validate_catalog.py
+      - name: Test catalog validator
+        run: python3 -m unittest discover -s tests -p 'test_*.py' -v
       - name: Run awesome-list content lint
         shell: bash
         run: |
@@ -30,4 +50,20 @@ jobs:
           # LICENSE file is not visible through GitHub's repository API until
           # the pull request containing it has been merged.
           sed -i '1i<!--lint disable awesome-github-->' README.md
-          npx awesome-lint
+          npx --yes awesome-lint@2.3.0
+
+  external-links:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Audit external links and permanent redirects
+        uses: Aws-Abdulsattar/Linkguard@186aacc69d4b56a110a4d4bb262f95f561b9e559 # v0.6.0
+        with:
+          strict-redirects: 'true'
+          fail-on-empty: 'true'
+          timeout: '15'

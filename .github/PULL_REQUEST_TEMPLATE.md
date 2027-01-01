@@ -20,4 +20,4 @@
 - [ ] The resource provides genuine, ongoing free genealogy functionality, not just a trial, sample, introductory credits or preview; paid-only resources are excluded.
 - [ ] I have disclosed any author/commercial affiliation and any automated-agent submission.
 - [ ] The resource respects privacy, consent, copyright, and access controls.
-- [ ] I ran `npx awesome-lint`.
+- [ ] I ran the catalog and Linkguard checks described in `CONTRIBUTING.md`, or reviewed the CI results.

@@ -49,8 +49,14 @@ Simply being useful for family activities or photo-based gifts is not enough to 
 
 ## Running Checks
 
-Run the linter before submitting:
+From the repository root, run the catalog and link checks:
 
 ```sh
-npx awesome-lint
+python3 scripts/validate_catalog.py
+python3 -m unittest discover -s tests -p 'test_*.py' -v
+uvx --from git+https://github.com/Aws-Abdulsattar/Linkguard.git@186aacc69d4b56a110a4d4bb262f95f561b9e559 linkguard --internal-only --fail-on-empty .
 ```
+
+CI also runs the pinned awesome-lint release (2.3.0); it temporarily adapts the centered HTML title for the linter without changing the committed README. Linkguard checks local Markdown file paths, images, and heading anchors; the catalog validator checks duplicate resources, section structure, labels, and descriptions.
+
+A separate weekly or manually triggered Linkguard audit checks external URLs and permanent redirects. External availability (including rate limits, geography, or access restrictions) is not a PR merge gate; investigate findings before removing or replacing a resource. Do not automatically rewrite links.
