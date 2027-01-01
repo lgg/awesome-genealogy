@@ -57,6 +57,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [Family Gem](https://github.com/michelesalvador/FamilyGem) - `Open Source` `Freemium` — Android family-tree editor with GEDCOM import and export, sources, media, collaboration, and chart export.
 - [GEDKeeper](https://github.com/Serg-Norseman/GEDKeeper) - `Open Source` `Free` — Cross-platform personal genealogy database with GEDCOM support, charts, maps, plugins, command-line tools, and an MCP server.
 - [Gramps](https://github.com/gramps-project/gramps) - `Open Source` `Free` — Feature-complete desktop genealogy application with source management, reports, maps, media, relationship analysis, and an extension ecosystem.
+- [Lineara](https://powerdigix.com/en/lineara/) - `Free` — Proprietary Windows genealogy application with local family-tree storage, GEDCOM import and export, backups, and shared-folder collaboration; free for personal and non-commercial use.
 - [RootsMagic](https://www.rootsmagic.com/) - `Freemium` — Windows and macOS genealogy application with offline family-tree management, record hints, source tools, reports, charts, books, and web publishing.
 
 ## Web and Self-Hosted Applications
