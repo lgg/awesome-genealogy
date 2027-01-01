@@ -124,6 +124,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 - [Gramps Web API](https://github.com/gramps-project/gramps-web-api) - `Open Source` `Free` — REST API and backend used by Gramps Web for genealogy data, media, authentication, search, and synchronization.
 - [Laravel GEDCOM](https://github.com/liberu-genealogy/laravel-gedcom) - `Open Source` `Free` — Laravel package for importing, exporting, and working with GEDCOM data in PHP applications.
 - [Open Archives MCP Server](https://github.com/coret/openarchieven-mcp-server) - `Open Source` `Free` — MCP, HTTP, and streaming server that exposes Open Archives records, statistics, census data, historical weather, and document transcriptions to AI clients.
+- [Open Genealogy Kit](https://github.com/ParaProServices/open-genealogy-kit) - `Open Source` `Free` — Free Python toolkit and read-only MCP server for genealogy: checks GEDCOM files, hides living people by default, checks evidence and DNA matches, formats citations, and lists 61 archives and directories in 19 countries.
 - [python-gedcom7](https://github.com/DavidMStraub/python-gedcom7) - `Open Source` `Free` — Python parser and serializer focused on the FamilySearch GEDCOM 7 specification.
 - [read-gedcom](https://github.com/arbre-app/read-gedcom) - `Open Source` `Free` — TypeScript GEDCOM parser designed for browser and Node.js applications.
 
