@@ -63,6 +63,7 @@ Prices, offerings, and availability can change. Self-hosting can incur infrastru
 ## Web and Self-Hosted Applications
 
 - [Genea](https://github.com/genea-app/genea-app) - `Open Source` `Free` — Local-first browser editor that reads and writes GEDCOM without requiring a server-side component.
+- [Genealines](https://github.com/eden91940/genealines) - `Open Source` `Free` — Self-hosted family-tree website with metro-map, couples, and geographic views, person pages with sources, invitation-based access on Cloudflare, and GEDCOM import (no export).
 - [Genealogy](https://github.com/MGeurts/genealogy) - `Open Source` `Free` — Laravel family-tree application with teams, roles, relationship management, and a modern web interface.
 - [GeneWeb](https://github.com/geneweb/geneweb) - `Open Source` `Free` — OCaml genealogy engine with a web interface, GEDCOM interoperability, privacy controls, and support for very large databases.
 - [Gramps Web](https://github.com/gramps-project/gramps-web) - `Open Source` `Free` — Collaborative web application that synchronizes with Gramps Desktop and provides charts, maps, search, media, and granular access control.
